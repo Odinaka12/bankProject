@@ -10,7 +10,7 @@ contract BankProject1 {
 
     mapping(address => Account) public accounts;
 
-    // 🔒 Reentrancy guard
+    //Reentrancy guard
     bool private locked;
 
     modifier nonReentrant() {
